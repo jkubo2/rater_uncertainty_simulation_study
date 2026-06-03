@@ -229,7 +229,7 @@ p <- ggplot(df_long, aes(x = noise_pct, y = value,
       "Dotted lines (precision/recall rows) show true model values. ",
       "Kappa bands follow Landis & Koch (1977): almost perfect \u22650.81, ",
       "substantial 0.61\u20130.80, moderate 0.41\u20130.60, fair 0.21\u20130.40.\n",
-      "Simulation: n = 500, 1,000 iterations, symmetric noise on positive cases only."
+      "Simulation: n = 500, 1,000 iterations, independent Bernoulli label noise on positive cases only."
     )
   )
 

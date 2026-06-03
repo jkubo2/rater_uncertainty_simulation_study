@@ -57,9 +57,9 @@ prevalence <- prev_val
 iterations = 1000
 rater2_relative = 1
 rater1_positive_noise = noise_val
-rater1_negative_noise = 0.01
+rater1_negative_noise = 0
 rater2_positive_noise = noise_val
-rater2_negative_noise = 0.01
+rater2_negative_noise = 0
 
 scenario_table <- tibble(
   target_precision      = target_precision,
